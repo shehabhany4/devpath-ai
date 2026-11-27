@@ -1,73 +1,92 @@
-# React + TypeScript + Vite
+<div align="center">
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+# 🤖 DevPath AI
 
-Currently, two official plugins are available:
+**Your personal, AI-powered roadmap to becoming a better developer.**
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+[![React](https://img.shields.io/badge/React-19-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)](https://react.dev)
+[![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)](https://www.typescriptlang.org)
+[![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-4-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)](https://tailwindcss.com)
+[![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)](https://supabase.com)
 
-## React Compiler
+[**Live Demo**](https://devpath-ai-gray.vercel.app)
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+</div>
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+## 💡 About
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+DevPath AI helps developers assess their skills, get a personalized learning plan, and learn with an AI mentor that explains things step by step.
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+## ✨ Features
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+- 🗺️ **Personalized Roadmap** – a learning plan built around your level, goals, and available time
+- 📝 **Skill Assessment** – short quizzes that show where you stand in each topic
+- 💬 **AI Mentor** – ask coding questions and get clear, step-by-step explanations
+- 📊 **Progress Tracking** – completion status for every topic in your roadmap
+- 🔐 **Authentication & onboarding** – sign up, log in, and set up your learning profile
+- 🌗 **Light / dark theme**
+
+## 🛠️ Tech Stack
+
+| Area | Tools |
+|---|---|
+| Framework | React 19, TypeScript, Vite |
+| Styling | Tailwind CSS 4, shadcn/ui, Lucide & Phosphor icons |
+| Routing | React Router DOM |
+| Data fetching | TanStack Query |
+| Forms & validation | React Hook Form, Zod |
+| Backend / Auth | Supabase (Auth, Database, Edge Functions) |
+| AI | Google Gemini API |
+| Deployment | Vercel |
+
+## 🗂️ Project Structure
+
+```text
+src/
+├── app/            # router
+├── components/     # shared UI + layout
+├── features/
+│   ├── auth/       # login, signup, guards
+│   ├── onboarding/
+│   ├── dashboard/
+│   ├── roadmap/
+│   ├── quiz/
+│   ├── mentor/
+│   └── landing/
+├── hooks/
+├── lib/
+└── types/
+supabase/
+├── migrations/
+└── functions/      # edge functions
 ```
 
-You can also install [eslint-plugin-react-x](https://npmx.dev/package/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://npmx.dev/package/eslint-plugin-react-dom) for React-specific lint rules:
+## ⚙️ Run Locally
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
-
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+```bash
+git clone https://github.com/shehabhany4/devpath-ai.git
+cd devpath-ai
+npm install
 ```
+
+Create a `.env` file in the project root:
+
+```env
+VITE_SUPABASE_URL=your_supabase_project_url
+VITE_SUPABASE_PUBLISHABLE_KEY=your_supabase_publishable_key
+```
+
+Then start the dev server:
+
+```bash
+npm run dev
+```
+
+## 👨‍💻 Author
+
+**Shehab Hany Helmy** – Front-End Developer (React.js & TypeScript)
+
+[![GitHub](https://img.shields.io/badge/GitHub-shehabhany4-181717?style=flat-square&logo=github)](https://github.com/shehabhany4)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Shehab_Hany-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/shehab-hany)
